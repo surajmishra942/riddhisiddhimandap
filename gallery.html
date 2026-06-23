@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Riddhi Siddhi Banquet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-serif { font-family: 'Playfair Display', serif; }
+        body { font-family: 'Outfit', sans-serif; }
+        .marigold-glow { background: linear-gradient(135deg, #fff8ec 0%, #ffedd5 50%, #ffe4b5 100%); }
+        .crimson-gradient { background: linear-gradient(135deg, #881337 0%, #be123c 100%); }
+        .gold-border { border-color: #d97706; }
+        .warm-shadow { box-shadow: 0 10px 30px -10px rgba(217, 119, 6, 0.2); }
+    </style>
+</head>
+<body class="bg-[#fff8ec] text-[#451a03] scroll-smooth overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#fff8ec]/95 backdrop-blur-md shadow-sm border-b gold-border">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex flex-col">
+                <span class="text-2xl font-extrabold tracking-widest text-[#881337] font-serif">RIDDHI SIDDHI</span>
+                <span class="text-[10px] text-[#d97706] font-bold tracking-widest uppercase">Kalyan Mandap & Banquet</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-bold tracking-wider uppercase text-[#78350f]">
+                <a href="index.html" class="hover:text-[#e11d48] transition">Home</a>
+                <a href="index.html#features" class="hover:text-[#e11d48] transition">Amenities</a>
+                <a href="gallery.html" class="text-[#e11d48] transition border-b-2 border-[#e11d48]">Gallery</a>
+                <a href="contact.html" class="hover:text-[#e11d48] transition">Contact</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://www.instagram.com/riddhisiddhimandap?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="text-[#e11d48] hover:text-[#881337] text-2xl transition">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="contact.html" class="crimson-gradient text-white px-7 py-3 rounded-full font-bold text-xs uppercase tracking-widest hover:shadow-lg hover:scale-105 transition duration-300 hidden sm:flex items-center gap-2 warm-shadow">
+                    <i class="fa-solid fa-phone"></i> Book Now
+                </a>
+                <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="md:hidden text-[#881337] text-2xl" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden border-t gold-border bg-[#fff8ec] px-6 py-4 flex flex-col gap-4 text-sm font-bold tracking-wider uppercase text-[#78350f]">
+            <a href="index.html" class="hover:text-[#e11d48] transition">Home</a>
+            <a href="index.html#features" class="hover:text-[#e11d48] transition">Amenities</a>
+            <a href="gallery.html" class="text-[#e11d48]">Gallery</a>
+            <a href="contact.html" class="hover:text-[#e11d48] transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Deep Warm Gallery Grid -->
+    <section class="py-24 marigold-glow min-h-screen">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-sm font-bold text-[#e11d48] tracking-widest uppercase">The Visual Vibe</span>
+                <h2 class="text-4xl font-bold mt-2 font-serif text-[#881337] tracking-wide">Our Photo Gallery</h2>
+                <div class="h-1.5 w-16 bg-[#f59e0b] mx-auto mt-5 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+                <!-- Gallery Images -->
+                <div class="bg-white p-2.5 rounded-[2rem] shadow-xl border-2 border-[#ffedd5] hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                    <div class="overflow-hidden rounded-3xl">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/riddhi-siddhi-cda-kalyan-mandap-and-banquet-hall-mahanadi-vihar-cuttack-banquet-halls-9jd51i3l2n-pziJHMUuMpgWuz74BWv3sZjyc4L5AG.webp" alt="Banquet Hall Interior" class="w-full h-[250px] object-cover object-center hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h4 class="font-bold text-[#881337] text-lg font-serif">Luminous Dining</h4>
+                        <p class="text-xs text-[#b45309] font-medium mt-1">Glow columns elevating the buffet.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-2.5 rounded-[2rem] shadow-xl border-2 border-[#ffedd5] hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                    <div class="overflow-hidden rounded-3xl">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/r-k-events-mahanadi-vihar-cuttack-caterers-srudef7bmp-Gzh0mZhOPPmPgp8U3A5KfXxNzTBTXs.avif" alt="Theme Decoration" class="w-full h-[250px] object-cover object-center hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h4 class="font-bold text-[#881337] text-lg font-serif">Themed Events</h4>
+                        <p class="text-xs text-[#b45309] font-medium mt-1">Bespoke stage decors for families.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-2.5 rounded-[2rem] shadow-xl border-2 border-[#ffedd5] hover:-translate-y-2 transition duration-300 flex flex-col justify-between">
+                    <div class="overflow-hidden rounded-3xl">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/riddhi-siddhi-mandap-and-banquet-hall-mahanadi-vihar-cuttack-banquet-halls-viwvjj371x-250-pJojClVJjYHU8nby7JBQo3ntIULj65.jpg" alt="Wedding Mandap" class="w-full h-[250px] object-cover object-center hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-4 text-center">
+                        <h4 class="font-bold text-[#881337] text-lg font-serif">Royal Mandaps</h4>
+                        <p class="text-xs text-[#b45309] font-medium mt-1">Flawless backdrops for vows.</p>
+                    </div>
+                </div>
+
+                <!-- Instagram QR Showcase Box -->
+                <div class="crimson-gradient p-6 rounded-[2rem] shadow-2xl text-white flex flex-col justify-center items-center text-center relative overflow-hidden">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-[#f59e0b] rounded-full blur-3xl opacity-50"></div>
+                    <i class="fa-brands fa-instagram text-4xl mb-4 text-[#ffedd5]"></i>
+                    <h4 class="font-bold tracking-wider text-xl font-serif mb-2">Scan for Reels</h4>
+                    <p class="text-xs text-[#ffedd5] font-light leading-relaxed mb-6 px-2">Watch live video tours, recent wedding setups, and full venue layouts on our official page!</p>
+                    <div class="bg-white p-2 rounded-2xl shadow-inner mb-6">
+                        <img src="riddhisiddhimandap_qr.jpg" alt="QR Code" class="w-28 h-28 object-contain">
+                    </div>
+                    <a href="https://www.instagram.com/riddhisiddhimandap?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="w-full bg-[#ffedd5] text-[#881337] text-sm font-bold py-3.5 rounded-xl shadow-lg hover:bg-white hover:scale-105 transition tracking-widest uppercase">
+                        Follow Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="crimson-gradient text-[#ffedd5] pt-10 pb-10 border-t-8 border-[#f59e0b]">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#fda4af] tracking-wider uppercase font-bold">
+            <p>© 2026 Riddhi Siddhi Banquet. All rights reserved.</p>
+            <p>Designed for Royal Celebrations.</p>
+        </div>
+    </footer>
+</body>
+</html>
